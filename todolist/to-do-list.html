@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO List</title>
+    <link rel="stylesheet" href="to-dolist.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=lists" />
+    <link rel="website icon" type="png" href="lists.png"
+</head>
+<body background="/img.jpeg">
+    <div class="container">
+        <font face="dena" size="10" color="black">TO-DO LIST </font>
+        <div class="Task-Input">
+            <input type="text" id="Task-Input" placeholder="Enter a new Task....:">
+        </div>
+        <div class="taskday">
+            <input type="date" id="taskday" placeholder="choose the date">
+            </div>
+        
+        <div class="addtaskButton">    
+            <button id="addtaskButton"><span class="material-symbols-outlined">lists</span>Add Task</button>
+            </div>
+        <ul id="tasklist"></ul>
+    </div>
+    <script src="todo-script.js"></script>
+</body>
+</html>

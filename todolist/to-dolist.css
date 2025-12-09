@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    padding: 10px;
+    background: linear-gradient(180deg, #fff, black);
+    background-size: 200% 200%;
+    border-radius: 30px;
+    box-shadow: 5px 15px 20px rgba(0, 0, 0, 0.4);
+    
+}
+font{
+    color: #000000;
+    margin-bottom: 50px;
+}
+.Task-Input{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.Task-Input input{
+    border: 1px solid black;
+    border-radius: 50px;
+    width: 70%;
+    padding: 10px;
+    font-size: 16px;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+
+}
+.taskday{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.taskday input{
+    border: 1px solid rgb(52, 50, 50);
+    border-radius: 50px;
+    width: 50%;
+    padding: 10px;
+    font-size: 16px;   
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+
+}  
+#taskList{
+    list-style-type: none;
+    padding: 0;
+}
+#addtaskButton {
+    width: 25%;
+    background-color: #ffffff; 
+    color: rgb(9, 1, 1);              
+    padding: 10px 10px;        
+    border: white;              
+    border-radius: 50px;        
+    cursor: pointer;           
+    font-size: 16px;           
+    transition: background-color 0.5s ease;
+    
+}
+#addtaskButton:hover{
+    background-color: #110404;
+    color: #f4f0f0;
+}
+.task-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 91%;
+    padding: 10px;
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    border-radius: 50px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.text-item span{
+    margin: 0 10px;
+}
+.completed{
+
+    text-decoration: line-through;
+    color: #888;
+}
+.delete-btn{
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-bottom: 4px;
+}
